@@ -15,3 +15,32 @@ body,.announcement,.site-header,.nav,.nav.open,.footer,.intro,.services-preview,
 .button-gold{background:#d2b078;color:#090909}
 .nav .nav-cta{border-color:#d2b078;color:#d2b078}
 @media(max-width:600px){.hero-image{filter:grayscale(100%) contrast(1.08) brightness(.62)}.hero-shade{background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.38)),linear-gradient(0deg,rgba(0,0,0,.68),transparent)}}
+
+/* MuseNoire pricing and editorial portfolio */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:38px 0 28px;align-items:stretch}
+.price-card{position:relative;background:#0c0c0c;border:1px solid var(--line);padding:30px 26px;display:flex;flex-direction:column;min-width:0}
+.price-card.featured{border-color:var(--gold);background:linear-gradient(160deg,#17130d,#090909 65%)}
+.price-ribbon{position:absolute;top:0;right:0;background:var(--gold);color:#080808;padding:8px 12px;font-size:8px;letter-spacing:.17em}
+.price-card h3,.fitting-panel h3{font:500 31px/1.1 'Bodoni Moda',serif;margin:14px 0 8px}
+.price{font:500 42px/1 'Bodoni Moda',serif;color:var(--gold);margin:10px 0}
+.price-summary{font-size:12px;line-height:1.8;color:#ddd;min-height:44px}
+.price-card ul{padding-left:18px;margin:18px 0 22px;color:#c9c9c9;font-size:11px;line-height:2}
+.price-fit{margin-top:auto;font-size:11px;line-height:1.8;color:#aaa;border-top:1px solid var(--line);padding-top:16px;min-height:90px}
+.price-card .button{margin-top:20px;align-self:flex-start}
+.fitting-panel{padding:32px;border:1px solid var(--line);background:#0b0b0b;margin-top:30px}
+.fitting-panel p{max-width:850px;font-size:12px;line-height:1.9;color:#ccc}
+.fine-print{font-size:11px!important;color:#aaa!important;line-height:1.8}
+.portfolio-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:38px 0 55px}
+.gallery-item{margin:0;position:relative;overflow:hidden;background:#101010;border:1px solid var(--line)}
+.gallery-item img{display:block;width:100%;height:430px;object-fit:cover;transition:transform .6s ease;filter:contrast(1.02)}
+.gallery-item:hover img{transform:scale(1.025)}
+.gallery-item.gallery-tall img{height:600px;object-position:center 30%}
+.gallery-item.gallery-wide{grid-column:1/-1}
+.gallery-item.gallery-wide img{height:520px;object-position:center 35%}
+.gallery-item figcaption{padding:13px 16px;color:var(--gold);font-size:8px;letter-spacing:.2em}
+.film-panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center;padding:30px;border:1px solid var(--line);background:#090909}
+.film-panel h2{font:500 clamp(32px,4vw,48px)/1.05 'Bodoni Moda',serif;margin:12px 0}
+.film-panel p:not(.section-kicker){font-size:12px;line-height:1.8;color:#bbb}
+.film-panel video{width:100%;max-height:480px;background:#000;display:block}
+@media(max-width:900px){.price-grid{grid-template-columns:1fr 1fr}.price-card:last-child{grid-column:1/-1}.film-panel{grid-template-columns:1fr}}
+@media(max-width:600px){.price-grid,.portfolio-gallery{grid-template-columns:1fr}.price-card:last-child{grid-column:auto}.price-card{padding:26px 22px}.price-fit{min-height:0}.gallery-item img,.gallery-item.gallery-tall img,.gallery-item.gallery-wide img{height:480px}.gallery-item.gallery-wide{grid-column:auto}.film-panel{padding:22px}}
