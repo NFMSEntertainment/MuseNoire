@@ -53,3 +53,14 @@ body{font-family:var(--font-body);font-weight:400}
 .hero h1,.page-hero h1,.section-wrap h2,.content-section h2,.audience-content h2,.service-tile h3,.quote-band blockquote,.info-card h3,.price-card h3,.fitting-panel h3,.price,.film-panel h2,.intro-mark{font-family:var(--font-display);font-weight:700;letter-spacing:-.055em}
 .hero h1 em,.page-hero h1 em,.section-wrap h2 em,.audience-content h2 em,.quote-band em{font-style:normal;font-weight:800}
 .footer>p{font-family:var(--font-display);font-style:normal;font-weight:600}
+
+
+/* MuseNoire — refined editorial typography: serif-adjacent, never traditional serif */
+:root{--font-display:'Tenor Sans',sans-serif;--font-body:'DM Sans',sans-serif}
+.wordmark{font-family:var(--font-display);font-weight:400;font-style:normal;letter-spacing:.015em}
+.wordmark span{font-style:normal}
+.hero h1,.page-hero h1,.section-wrap h2,.content-section h2,.audience-content h2,.service-tile h3,.quote-band blockquote,.info-card h3,.price-card h3,.fitting-panel h3,.price,.film-panel h2,.intro-mark{font-family:var(--font-display);font-weight:400;letter-spacing:-.025em}
+.hero h1 em,.page-hero h1 em,.section-wrap h2 em,.audience-content h2 em,.quote-band em{font-style:italic;font-weight:400}
+.footer>p{font-family:var(--font-display);font-style:normal;font-weight:400}
+.price-card h3,.fitting-panel h3{font-family:var(--font-display);font-weight:400;letter-spacing:-.015em}
+.price{font-family:var(--font-display);font-weight:400;letter-spacing:-.02em}
